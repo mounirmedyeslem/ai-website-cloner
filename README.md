@@ -1,5 +1,8 @@
 # AI Website Cloner Template
 
+<p align="center">
+  <img src="ai-cloner-banner.png" alt="AI Website Cloner" width="720" />
+</p>
 <a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/JCodesMore/ai-website-cloner-template/stargazers"><img src="https://img.shields.io/github/stars/JCodesMore/ai-website-cloner-template?style=flat" alt="Stars" /></a> <a href="https://discord.gg/hrTSX5yTpB"><img src="https://img.shields.io/discord/1400896964597383279?label=discord" alt="Discord" /></a>
 
 A reusable template for reverse-engineering any website into a clean, modern Next.js codebase using AI coding agents. 
@@ -149,6 +152,12 @@ Each script regenerates the platform-specific copies automatically. Agents that 
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=JCodesMore/ai-website-cloner-template&type=Date)](https://star-history.com/#JCodesMore/ai-website-cloner-template&Date)
+
+## 👨‍💻 Creator & Maintainer
+
+**تم صنعه وتطويره بواسطة (Made by) Mounir Med yeslem**
+- 🌐 **Website:** [mounirmed.site](https://mounirmed.site)
+- 📧 **Email:** [mounirmedyeslem@gmail.com](mailto:mounirmedyeslem@gmail.com)
 
 ## License
 
